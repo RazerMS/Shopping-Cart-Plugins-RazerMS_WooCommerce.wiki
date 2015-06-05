@@ -26,7 +26,7 @@ ClassiPress Version 3.2.1
 
 *Replace xxxxxxxxxxxxxxx with your wordpress themes domain
 
-1. Save the configuration.
+Save the configuration.
 
 ## Notes
 
