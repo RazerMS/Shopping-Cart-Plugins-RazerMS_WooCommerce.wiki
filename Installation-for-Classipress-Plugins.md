@@ -1,5 +1,5 @@
 ## Requirement
-ClassiPress Version 3.2.x and below
+ClassiPress Version 3.2.1
 
 ## Installation instruction
 1. Download this plugins and extract/unzip the files.
@@ -20,7 +20,9 @@ ClassiPress Version 3.2.x and below
 
 1. Click on the `MERCHANT PROFILE` menu. Fill in Callback URL with your wordpress themes URL.
 
-```Return URL: http://xxxxxxxxxxxxxxx/dashboard/?mode=callback```
+```Return URL: already set in scripts```
+
+```Callback URL: http://xxxxxxxxxxxxxxx/dashboard/?mode=callback```
 
 *Replace xxxxxxxxxxxxxxx with your wordpress themes domain
 
