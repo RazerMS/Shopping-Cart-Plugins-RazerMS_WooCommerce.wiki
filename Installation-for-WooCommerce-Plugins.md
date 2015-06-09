@@ -29,8 +29,10 @@ assistance, please email support@molpay.com
 
 Downloads
 ---------
-[WooCommerce] (https://github.com/MOLPay/WordPress/blob/master/dist/woocommerce-molpay.zip?raw=true)
-[WooCommerce Seamless] (https://github.com/MOLPay/WordPress/blob/master/dist/woocommerce-Seamless-molpay.zip?raw=true)
+* [WooCommerce] (https://github.com/MOLPay/WordPress/blob/master/dist/woocommerce-molpay.zip?raw=true)
+
+
+* [WooCommerce Seamless] (https://github.com/MOLPay/WordPress/blob/master/dist/woocommerce-Seamless-molpay.zip?raw=true)
 
 Installations
 -------------
