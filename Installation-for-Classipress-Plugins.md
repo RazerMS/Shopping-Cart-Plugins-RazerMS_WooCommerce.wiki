@@ -2,7 +2,7 @@
 ClassiPress Version 3.2.1
 
 ## Installation instruction
-1. Download this plugins and extract/unzip the files.
+1. [Download] (https://github.com/MOLPay/WordPress/blob/master/dist/classipress.zip?raw=true) this plugins and extract/unzip the files.
 
 1. Upload or copy those file and folder into your Wordpress root folder. (`wp-content` > `plugins` > paste here)
 
