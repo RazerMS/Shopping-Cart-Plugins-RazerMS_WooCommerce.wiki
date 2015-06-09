@@ -27,13 +27,15 @@ MOLPay Sdn. Bhd. is not responsible for any problems that might arise from the u
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
 assistance, please email support@molpay.com 
 
+Downloads
+---------
+[WooCommerce] (https://github.com/MOLPay/WordPress/blob/master/dist/woocommerce-molpay.zip?raw=true)
+[WooCommerce Seamless] (https://github.com/MOLPay/WordPress/blob/master/dist/woocommerce-Seamless-molpay.zip?raw=true)
 
 Installations
 -------------
 
-1. Download or clone this repository.
-
-2. Extract the downloaded repository.
+1. Download this repository.
 
 2. Now, login to your Wordpress WooCommerce backend dashboard, Navigate to Plugins menu.
 
