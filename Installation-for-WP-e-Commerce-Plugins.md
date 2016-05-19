@@ -20,15 +20,14 @@ assistance, please email support@molpay.com
 
 Installations
 -------------
-1. [Download] (https://github.com/MOLPay/WordPress/blob/master/dist/wp-e-commerce.zip?raw=true)this repository.
+1. [Download] (https://github.com/MOLPay/WordPress/blob/master/dist/wp-e-commerce.zip?raw=true) this repository.
 
-1. Click on the Add New plugin. Then, install the plugin using the wp-e-commerce.zip file under distribution folder from the downloaded repository.
+1. Extract downloaded zip file (wp-e-commerce.zip). Then manually upload to your current plugin wp-e-commerce's folder. 
 
-1. Once the plugin finish installing, Actived it.
+1. Now, login to your Wordpress backend dashboard, activate the plugin.
 
-1. Now, login to your Wordpress backend dashboard, Navigate to Setting > Store > Payments
+1. Navigate to Setting > Store > Payments, Click on MOLPay Malaysia Online Payment Gateway Settings and fill in the Merchant ID and Verify Key
 
-1. Click on MOLPay Malaysia Online Payment Gateway Settings and fill in the Merchant ID and Verify Key  
 1. You can get it from MOLPay Merchant Dashboard. https://www.onlinepayment.com.my/MOLPay/
 
 1. Save the configurations.
