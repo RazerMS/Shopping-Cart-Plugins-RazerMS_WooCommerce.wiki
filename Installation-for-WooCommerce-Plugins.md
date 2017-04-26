@@ -13,6 +13,7 @@ New Update 17/3/2015
 - WooCommerce Seamless Plugin
 
 Last Update:
+- WooCommerce version 2.6.x WP 4.7.x and above
 
 - WooCommerce version 2.3.x WP 4.1.x and above
 
