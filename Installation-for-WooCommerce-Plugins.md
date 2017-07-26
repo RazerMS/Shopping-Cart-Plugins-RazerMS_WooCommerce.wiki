@@ -35,7 +35,7 @@ Downloads
 
 * [WooCommerce Seamless] (https://github.com/MOLPay/WordPress/blob/master/dist/woocommerce-Seamless-molpay.zip?raw=true)
 
-* [WooCommerce Seamless + Sequential Pro] (https://github.com/MOLPay/WordPress/blob/master/dist/wc+molpay+sequential_pro.zip?raw=true)
+* [WooCommerce Seamless + Sequential Pro Support] (https://github.com/MOLPay/WordPress/blob/master/dist/wc+molpay+sequential_pro.zip?raw=true)
 
 Installations
 -------------
