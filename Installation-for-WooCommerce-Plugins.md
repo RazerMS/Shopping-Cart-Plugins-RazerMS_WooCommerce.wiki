@@ -54,9 +54,7 @@ Installations
 
 7. Save the configurations.
 
-8. Log in your merchant account at [Portal] (https://portal.molpay.com). Click Transaction > Transaction Settings > 3 Endpoint setting.
-
-9. Fill in Callback URL with your shopping cart URL.
+8. Click on the MERCHANT PROFILE menu. Fill in Callback URL with your shopping cart URL.
 
   ``Return URL : http://shoppingcarturl/?wc-api=WC_Molpay_Gateway``
   
