@@ -54,7 +54,7 @@ Installations
 
 7. Save the configurations.
 
-8. Log in your merchant account at https://portal.molpay.com . Click Transaction > Transaction Settings > 3 Endpoint 
+8. Log into your merchant account at https://portal.molpay.com . Click Transaction > Transaction Settings > 3 Endpoint 
    setting.
 
 9. Fill in Callback URL with your shopping cart URL.
