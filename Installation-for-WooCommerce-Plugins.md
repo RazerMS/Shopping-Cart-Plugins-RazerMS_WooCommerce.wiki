@@ -8,7 +8,7 @@ MOLPay Plugin for Wordpress WooCommerce Shopping Cart developed by MOLPay techni
 
 Supported version
 -----------------
-New Update 17/3/2015
+New Update 20/4/2018
 
 - WooCommerce Seamless Plugin
 
