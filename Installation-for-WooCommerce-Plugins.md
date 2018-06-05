@@ -35,12 +35,12 @@ Downloads
 ---------
 * [WooCommerce] (https://github.com/MOLPay/WordPress/blob/master/dist/woocommerce-molpay.zip?raw=true)
 
-
-
-
 * [WooCommerce Seamless] (https://github.com/MOLPay/WordPress/blob/master/dist/woocommerce-Seamless-molpay.zip?raw=true)
 
-* [WooCommerce Seamless + Sequential Pro Support] (https://github.com/MOLPay/WordPress/blob/master/dist/wc+molpay+sequential_pro.zip?raw=true)
+* [WooCommerce Seamless + Sequential Pro Support] (https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/wc+molpay+sequential_pro.zip?raw=true)
+
+* [WooCommerce Seamless + WooCommerce Sequential Order Numbers] (https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/wc+molpay+Sequential%20Order%20Numbers.zip?raw=true)
+
 
 Installations
 -------------
