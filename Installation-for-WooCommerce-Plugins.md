@@ -72,6 +72,21 @@ Installations
   
 *Replace `shoppingcarturl` with your shoppingcart domain
 
+
+Addition installations( WooCommerce Sequential Order Numbers / WooCommerce Sequential Order Numbers Pro)
+-------------
+1. Download WooCommerce Sequential Order Numbers plugin / WooCommerce Sequential Order Numbers Pro plugin
+
+2. Login to your Wordpress WooCommerce backend dashboard, Navigate to Plugins menu.
+
+3. Once the plugin finish installing, Actived it.
+
+**Note** 
+
+[WooCommerce Seamless + WooCommerce Sequential Order Numbers Support] is for WooCommerce Sequential Order Numbers plugin (https://wordpress.org/plugins/woocommerce-sequential-order-numbers/)
+
+[WooCommerce Seamless + WooCommerce Sequential Order Numbers Pro Support] is for Sequential Order Numbers Pro plugin (https://woocommerce.com/products/sequential-order-numbers-pro/)
+
 Contribution
 ------------
 
