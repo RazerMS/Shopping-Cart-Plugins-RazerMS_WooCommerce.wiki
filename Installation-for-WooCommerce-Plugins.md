@@ -40,7 +40,7 @@ Downloads
 Installations
 -------------
 
-1. Download the required plugin.
+1. Download the plugin. For sequential order numbers plugin, refer [additional installation](#Addition-installations)
 
 2. Now, login to your Wordpress backend dashboard, Navigate to Plugins menu.
 
@@ -50,9 +50,9 @@ Installations
 
 5. Now, navigate to WooCommerce > Settings > Payment Gateways/Checkout.
 
-6. Click on the Payment Gateways | `MOLPay`, fill up the required MOLPay plugin admin setting such as Merchant ID, Verify Key, Secret Key, and Account Type.
+6. Click on the Payment Gateways | `MOLPay`, fill up the required MOLPay plugin admin configuration setting such as Merchant ID, Verify Key, Secret Key, and Account Type.
 
-7. Save the configurations.
+7. Save the configuration setting.
 
 8. Log into your merchant account at https://portal.molpay.com . Click Transaction > Transaction Settings > End Point Setting.
 
