@@ -40,7 +40,7 @@ Downloads
 Installations
 -------------
 
-1. Download the plugin. For sequential order numbers plugin, refer [additional installation](#addition-installations)
+1. Download the plugin. For sequential order numbers plugin, refer [additional installation](#addition-installation)
 
 2. Now, login to your Wordpress backend dashboard, Navigate to Plugins menu.
 
@@ -66,13 +66,16 @@ Installations
   
 *Replace `shoppingcarturl` with your shoppingcart domain
 
-Addition installations
+Addition installation
 -------------
-1. Download WooCommerce Sequential Order Numbers plugin / WooCommerce Sequential Order Numbers Pro plugin
 
-2. Login to your Wordpress WooCommerce backend dashboard, Navigate to Plugins menu.
+1. The following steps is for user who want to use MOLPay Plugin for Sequential Order Numbers & Sequential Order Numbers Pro.
 
-3. Once the plugin finish installing, Actived it.
+2. Download WooCommerce Sequential Order Numbers plugin / WooCommerce Sequential Order Numbers Pro plugin
+
+3. Login to your Wordpress WooCommerce backend dashboard, Navigate to Plugins menu.
+
+4. Once the plugin finish installing, Actived it.
 
 **Download Link** 
 
