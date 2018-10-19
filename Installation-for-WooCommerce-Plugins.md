@@ -8,10 +8,6 @@ MOLPay Plugin for Wordpress WooCommerce Shopping Cart developed by MOLPay techni
 
 Supported version
 -----------------
-New Update 20/4/2018
-
-- WooCommerce Seamless Plugin
-
 Last Update:
 
 - WooCommerce version 3.x.x WP 4.x.x and above
@@ -33,46 +29,44 @@ assistance, please email support@molpay.com
 
 Downloads
 ---------
-* [WooCommerce](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/wc+molpay.zip?raw=true)
+* [WooCommerce MOLPay Normal Plugin](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/v2.5.0/woocommerce_molpay_normal_v2.5.0.zip?raw=true)
 
-* [WooCommerce Seamless](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/wc+molpay%20Seamless.rar?raw=true)
+* [WooCommerce MOLPay Seamless Plugin](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/v2.5.0/woocommerce_molpay_seamless_v2.5.0.zip?raw=true)
 
-* [WooCommerce Seamless + WooCommerce Sequential Order Numbers Support](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/wc+molpay+Sequential%20Order%20Numbers.zip?raw=true)
+* [WooCommerce MOLPay Seamless Plugin for Sequential Order Numbers](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/v2.5.0/woocommerce_molpay_seamless_for_sequential_order_numbers_v2.5.0.zip?raw=true)
 
-* [WooCommerce Seamless + WooCommerce Sequential Order Numbers Pro Support](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/woocommerce-sequential-order-numbers-pro.zip?raw=true)
+* [WooCommerce MOLPay Seamless Plugin for Sequential Order Numbers Pro](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/v2.5.0/woocommerce_molpay_seamless_for_sequential_order_numbers_pro_v2.5.0.zip?raw=true)
 
 Installations
 -------------
 
-1. Download this repository.
+1. Download the required plugin.
 
-2. Now, login to your Wordpress WooCommerce backend dashboard, Navigate to Plugins menu.
+2. Now, login to your Wordpress backend dashboard, Navigate to Plugins menu.
 
-3. Click on the Add New plugin. Then, install the plugin using the woocommerce-molpay.zip file under distribution folder from the downloaded repository.
+3. Click on the Add New plugins. Then, upload the downloaded plugin.
 
 4. Once the plugin finish installing, Actived it.
 
 5. Now, navigate to WooCommerce > Settings > Payment Gateways/Checkout.
 
-6. Click on the Payment Gateways | `MOLPay`, Then fill up the required MOLPay plugin admin setting such as Merchant ID, Verify Key, Secret Key, and Account.
+6. Click on the Payment Gateways | `MOLPay`, fill up the required MOLPay plugin admin setting such as Merchant ID, Verify Key, Secret Key, and Account Type.
 
 7. Save the configurations.
 
-8. Log into your merchant account at https://portal.molpay.com . Click Transaction > Transaction Settings > Endpoint 
-   setting.
+8. Log into your merchant account at https://portal.molpay.com . Click Transaction > Transaction Settings > End Point Setting.
 
 9. Fill in Callback URL with your shopping cart URL.
 
-  ``Return URL : http://shoppingcarturl/?wc-api=WC_Molpay_Gateway``
+   ``Return URL : http://shoppingcarturl/?wc-api=WC_Molpay_Gateway``
   
-  ``Notification URL : http://shoppingcarturl/?wc-api=WC_Molpay_Gateway`` 
+   ``Notification URL : http://shoppingcarturl/?wc-api=WC_Molpay_Gateway`` 
 
-  ``Callback URL : http://shoppingcarturl/?wc-api=WC_Molpay_Gateway`` 
+   ``Callback URL : http://shoppingcarturl/?wc-api=WC_Molpay_Gateway`` 
   
 *Replace `shoppingcarturl` with your shoppingcart domain
 
-
-Addition installations( WooCommerce Sequential Order Numbers / WooCommerce Sequential Order Numbers Pro)
+Addition installations
 -------------
 1. Download WooCommerce Sequential Order Numbers plugin / WooCommerce Sequential Order Numbers Pro plugin
 
@@ -80,11 +74,11 @@ Addition installations( WooCommerce Sequential Order Numbers / WooCommerce Seque
 
 3. Once the plugin finish installing, Actived it.
 
-**Note** 
+**Download Link** 
 
-[WooCommerce Seamless + WooCommerce Sequential Order Numbers Support](https://wordpress.org/plugins/woocommerce-sequential-order-numbers/) is for WooCommerce Sequential Order Numbers plugin 
+[WooCommerce Sequential Order Numbers Plugin](https://wordpress.org/plugins/woocommerce-sequential-order-numbers/)
 
-[WooCommerce Seamless + WooCommerce Sequential Order Numbers Pro Support](https://woocommerce.com/products/sequential-order-numbers-pro/) is for Sequential Order Numbers Pro plugin 
+[WooCommerce Sequential Order Numbers Pro Plugin](https://woocommerce.com/products/sequential-order-numbers-pro/)
 
 Contribution
 ------------
@@ -95,7 +89,7 @@ You can contribute to this plugin by sending the pull request to this repository
 Issues
 ------------
 
-Submit issue to this repository or email to our support@molpay.com
+Submit issue to this [repository](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/issues) or email to our support@molpay.com
 
 
 Support
