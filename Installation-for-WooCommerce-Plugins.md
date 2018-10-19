@@ -82,9 +82,9 @@ Addition installations( WooCommerce Sequential Order Numbers / WooCommerce Seque
 
 **Note** 
 
-[WooCommerce Seamless + WooCommerce Sequential Order Numbers Support] is for WooCommerce Sequential Order Numbers plugin (https://wordpress.org/plugins/woocommerce-sequential-order-numbers/)
+[WooCommerce Seamless + WooCommerce Sequential Order Numbers Support](https://wordpress.org/plugins/woocommerce-sequential-order-numbers/) is for WooCommerce Sequential Order Numbers plugin 
 
-[WooCommerce Seamless + WooCommerce Sequential Order Numbers Pro Support] is for Sequential Order Numbers Pro plugin (https://woocommerce.com/products/sequential-order-numbers-pro/)
+[WooCommerce Seamless + WooCommerce Sequential Order Numbers Pro Support](https://woocommerce.com/products/sequential-order-numbers-pro/) is for Sequential Order Numbers Pro plugin 
 
 Contribution
 ------------
