@@ -33,13 +33,13 @@ assistance, please email support@molpay.com
 
 Downloads
 ---------
-* [WooCommerce] (https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/wc+molpay.zip?raw=true)
+* [WooCommerce](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/wc+molpay.zip?raw=true)
 
-* [WooCommerce Seamless] (https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/wc+molpay%20Seamless.rar?raw=true)
+* [WooCommerce Seamless](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/wc+molpay%20Seamless.rar?raw=true)
 
-* [WooCommerce Seamless + WooCommerce Sequential Order Numbers Support] (https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/wc+molpay+Sequential%20Order%20Numbers.zip?raw=true)
+* [WooCommerce Seamless + WooCommerce Sequential Order Numbers Support](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/wc+molpay+Sequential%20Order%20Numbers.zip?raw=true)
 
-* [WooCommerce Seamless + WooCommerce Sequential Order Numbers Pro Support] (https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/woocommerce-sequential-order-numbers-pro.zip?raw=true)
+* [WooCommerce Seamless + WooCommerce Sequential Order Numbers Pro Support](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/woocommerce-sequential-order-numbers-pro.zip?raw=true)
 
 Installations
 -------------
