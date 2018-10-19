@@ -54,7 +54,7 @@ Installations
 
 5. Now, navigate to WooCommerce > Settings > Payment Gateways/Checkout.
 
-6. Click on the Payment Gateways | `MOLPay`, Then fill up the required admin setting like Merchant ID, Verify Key, Secret Key, and Account.
+6. Click on the Payment Gateways | `MOLPay`, Then fill up the required MOLPay plugin admin setting such as Merchant ID, Verify Key, Secret Key, and Account.
 
 7. Save the configurations.
 
