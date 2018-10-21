@@ -40,7 +40,7 @@ Downloads
 Installations
 -------------
 
-1. Download the plugin. For sequential order numbers plugin, refer [additional installation](#addition-installation)
+1. Download the plugin. For sequential order numbers plugin, refer [additional installation](#additional-installation)
 
 2. Now, login to your Wordpress backend dashboard, Navigate to Plugins menu.
 
