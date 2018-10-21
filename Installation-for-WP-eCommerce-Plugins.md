@@ -1,8 +1,6 @@
 MOLPay Wordpress eCommerce Plugin
 =====================
-
-MOLPay Plugin for Wordpress eCommerce Shopping Cart develop by MOLPay technical team.
-
+MOLPay Plugin for Wordpress eCommerce Shopping Cart is developed by MOLPay technical team.
 
 Supported version
 -----------------
@@ -12,7 +10,6 @@ WP eCommerce 3.9.x.x and WP 4.1.x
 
 Notes
 -----
-
 MOLPay Sdn. Bhd. is not responsible for any problems that might arise from the use of this module. 
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
 assistance, please email support@molpay.com 
@@ -37,19 +34,15 @@ Installations
 
 Contribution
 ------------
-
 You can contribute to this plugin by sending the pull request to this repository.
-
 
 Issues
 ------------
-
 Submit issue to this [repository](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/issues) or email to our support@molpay.com
 
 
 Support
 -------
-
 Merchant Technical Support / Customer Care : support@molpay.com <br>
 Sales/Reseller Enquiry : sales@molpay.com <br>
 Marketing Campaign : marketing@molpay.com <br>
