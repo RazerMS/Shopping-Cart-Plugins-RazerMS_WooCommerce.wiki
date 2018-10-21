@@ -17,10 +17,13 @@ MOLPay Sdn. Bhd. is not responsible for any problems that might arise from the u
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
 assistance, please email support@molpay.com 
 
+Downloads
+---------
+* [WP eCommerce MOLPay Normal Plugin](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WP%20eCommerce/v2.1.x/wp-e-commerce_molpay_normal_v2.1.1.zip?raw=true)
 
 Installations
 -------------
-1. [Download](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WP%20eCommerce/v2.1.x/wp-e-commerce_molpay_normal_v2.1.1.zip?raw=true) the plugin (zipped file).
+1. Download the plugin (zipped file).
 
 2. Extract downloaded zip file, then manually upload to your current plugin wp-e-commerce's folder. 
 
