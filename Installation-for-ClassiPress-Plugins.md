@@ -15,7 +15,7 @@ assistance, please email support@molpay.com
 
 Downloads
 ---------
-* [WP eCommerce MOLPay Normal Plugin](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/ClassiPress/v1.x/classipress_v1.0.zip?raw=true)
+* [WP ClassiPress MOLPay Normal Plugin](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/ClassiPress/v1.x/classipress_v1.0.zip?raw=true)
 
 Installation
 -------------
