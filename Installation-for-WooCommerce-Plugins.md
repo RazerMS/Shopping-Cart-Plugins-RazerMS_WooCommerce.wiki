@@ -66,7 +66,7 @@ Installations
   
 *Replace `shoppingcarturl` with your shoppingcart domain
 
-Addition installation
+Additional installation
 -------------
 
 1. The following steps is for user who want to use MOLPay Plugin for Sequential Order Numbers & Sequential Order Numbers Pro.
