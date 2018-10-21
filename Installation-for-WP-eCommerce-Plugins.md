@@ -1,7 +1,7 @@
-MOLPay Wordpress e-Commerce Plugin
+MOLPay Wordpress eCommerce Plugin
 =====================
 
-MOLPay Plugin for Wordpress e-Commerce Shopping Cart develop by MOLPay technical team.
+MOLPay Plugin for Wordpress eCommerce Shopping Cart develop by MOLPay technical team.
 
 
 Supported version
@@ -20,17 +20,17 @@ assistance, please email support@molpay.com
 
 Installations
 -------------
-1. [Download] (https://github.com/MOLPay/WordPress/blob/master/dist/wp-e-commerce.zip?raw=true) this repository.
+1. [Download](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WP%20eCommerce/v2.1.x/wp-e-commerce_molpay_normal_v2.1.1.zip?raw=true) the plugin (zipped file).
 
-1. Extract downloaded zip file (wp-e-commerce.zip). Then manually upload to your current plugin wp-e-commerce's folder. 
+2. Extract downloaded zip file, then manually upload to your current plugin wp-e-commerce's folder. 
 
-1. Now, login to your Wordpress backend dashboard, activate the plugin.
+3. Now, login to your Wordpress backend dashboard, activate the plugin.
 
-1. Navigate to Setting > Store > Payments, Click on MOLPay Malaysia Online Payment Gateway Settings and fill in the Merchant ID and Verify Key
+4. Navigate to Setting > Store > Payments, Click on MOLPay Malaysia Online Payment Gateway Settings and fill in the Merchant ID and Verify Key
 
-1. You can get it from MOLPay Merchant Dashboard. https://www.onlinepayment.com.my/MOLPay/
+5. You can get it from [MOLPay Merchant Portal](https://portal.molpay.com).
 
-1. Save the configurations.
+6. Save the configurations.
 
 Contribution
 ------------
