@@ -29,13 +29,13 @@ assistance, please email support@molpay.com
 
 Downloads
 ---------
-* [WooCommerce MOLPay Normal Plugin](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.5.x/woocommerce_molpay_normal_v2.5.0.zip?raw=true)
+* [WooCommerce MOLPay Normal Plugin](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.5.x/v2.5.1/woocommerce_molpay_normal.zip?raw=true)
 
-* [WooCommerce MOLPay Seamless Plugin](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.5.x/woocommerce_molpay_seamless_v2.5.0.zip?raw=true)
+* [WooCommerce MOLPay Seamless Plugin](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.5.x/v2.5.1/woocommerce_molpay_seamless.zip?raw=true)
 
-* [WooCommerce MOLPay Seamless Plugin for Sequential Order Numbers](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.5.x/woocommerce_molpay_seamless_for_sequential_order_numbers_v2.5.0.zip?raw=true)
+* [WooCommerce MOLPay Seamless Plugin for Sequential Order Numbers](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.5.x/v2.5.2/woocommerce_molpay_seamless_for_sequential_order_numbers.zip?raw=true)
 
-* [WooCommerce MOLPay Seamless Plugin for Sequential Order Numbers Pro](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.5.x/woocommerce_molpay_seamless_for_sequential_order_numbers_pro_v2.5.0.zip?raw=true)
+* [WooCommerce MOLPay Seamless Plugin for Sequential Order Numbers Pro](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.5.x/v2.5.2/woocommerce_molpay_seamless_for_sequential_order_numbers_pro.zip?raw=true)
 
 Installations
 -------------
