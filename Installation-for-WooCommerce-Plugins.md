@@ -8,7 +8,6 @@ MOLPay Plugin for Wordpress WooCommerce Shopping Cart developed by MOLPay techni
 
 Supported version
 -----------------
-Last Update:
 
 - WooCommerce version 3.x.x WP 4.x.x and above
 
