@@ -73,6 +73,8 @@ Installations
   
 *Replace `shoppingcarturl` with your shoppingcart domain
 
+11. Inform support team to enable `BLOCK DUPLICATE ORDER ID` to prevent buyer making unnecessary payment.
+
 Additional installation
 -------------
 
