@@ -38,7 +38,7 @@ You can contribute to this plugin by sending the pull request to this repository
 
 Issues
 ------------
-Submit issue to this [repository](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/issues) or email to our support@molpay.com
+Submit issue to this [repository](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/issues) or email to our support-sa@razer.com
 
 
 Support
