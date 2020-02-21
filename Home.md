@@ -1,1 +1,1 @@
-Welcome to the MOLPay Wordpress Plugin wiki!
+Welcome to the Razer Merchant Services Wordpress Plugin wiki!
