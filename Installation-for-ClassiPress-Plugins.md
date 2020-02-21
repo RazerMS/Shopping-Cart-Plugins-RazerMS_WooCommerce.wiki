@@ -15,7 +15,7 @@ assistance, please email support-sa@razer.com
 
 Downloads
 ---------
-* [WP ClassiPress MOLPay Normal Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/ClassiPress/v1.x/classipress_v1.0.zip?raw=true)
+* [WP ClassiPress RazerMS Normal Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/ClassiPress/v1.x/classipress_v1.0.zip?raw=true)
 
 Installation
 -------------
