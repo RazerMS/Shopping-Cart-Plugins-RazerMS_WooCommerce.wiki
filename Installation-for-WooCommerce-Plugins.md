@@ -3,7 +3,7 @@
 Razer Merchant Services Wordpress WooCommerce Plugin
 =====================
 
-Razer Merchant Services Plugin for Wordpress WooCommerce Shopping Cart developed by MOLPay technical team.
+Razer Merchant Services Plugin for Wordpress WooCommerce Shopping Cart developed by Razer Merchant Services technical team.
 
 
 Supported version
@@ -28,13 +28,13 @@ assistance, please email support-sa@razer.com
 
 Downloads
 ---------
-* [WooCommerce MOLPay Normal Plugin](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.7.x/v2.7.1/woocommerce_molpay_normal.zip?raw=true)
+* [WooCommerce MOLPay Normal Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.7.x/v2.7.1/woocommerce_molpay_normal.zip?raw=true)
 
-* [WooCommerce MOLPay Seamless Plugin](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.7.x/v2.7.1/woocommerce_molpay_seamless.zip?raw=true)
+* [WooCommerce MOLPay Seamless Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.7.x/v2.7.1/woocommerce_molpay_seamless.zip?raw=true)
 
-* [WooCommerce MOLPay Seamless Plugin for Sequential Order Numbers](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.6.x/v2.6.0/woocommerce_molpay_seamless_for_sequential_order_numbers.zip?raw=true)
+* [WooCommerce MOLPay Seamless Plugin for Sequential Order Numbers](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.6.x/v2.6.0/woocommerce_molpay_seamless_for_sequential_order_numbers.zip?raw=true)
 
-* [WooCommerce MOLPay Seamless Plugin for Sequential Order Numbers Pro](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.6.x/v2.6.0/woocommerce_molpay_seamless_for_sequential_order_numbers_pro.zip?raw=true)
+* [WooCommerce MOLPay Seamless Plugin for Sequential Order Numbers Pro](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.6.x/v2.6.0/woocommerce_molpay_seamless_for_sequential_order_numbers_pro.zip?raw=true)
 
 Installations
 -------------
@@ -61,7 +61,7 @@ Installations
 
 8. Save the configuration setting.
 
-9. Log into [MOLPay Merchant Portal](https://portal.molpay.com), click Transaction > Transaction Settings > End Point Setting.
+9. Log into [RazerMS Merchant Portal](https://portal.molpay.com), click Transaction > Transaction Settings > End Point Setting.
 
 10. Fill in Callback URL with your shopping cart URL.
 
@@ -99,7 +99,7 @@ You can contribute to this plugin by sending the pull request to this repository
 Issues
 ------------
 
-Submit issue to this [repository](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/issues) or email to our support-sa@razer.com
+Submit issue to this [repository](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/issues) or email to our support-sa@razer.com
 
 
 Support
