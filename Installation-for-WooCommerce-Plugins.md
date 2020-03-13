@@ -24,6 +24,8 @@ Razer Merchant Services is not responsible for any problems that might arise fro
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
 assistance, please email support-sa@razer.com 
 
+![Razer Merchant Services Seamless Plugin](https://user-images.githubusercontent.com/19460508/76588159-3ffb9580-6521-11ea-8fc7-023c1d8d86a3.png)
+
 Downloads
 ---------
 * [WooCommerce Razer Merchant Services Normal Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v3.0.x/v3.0.0/woocommerce_rms_normal.zip?raw=true)
