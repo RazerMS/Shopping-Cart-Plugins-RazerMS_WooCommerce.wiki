@@ -1,5 +1,3 @@
-![Screenshot for WooCommerce Seamless Plugin](https://cloud.githubusercontent.com/assets/6263224/6680657/489316a2-cc95-11e4-8bf2-356b3c1f4526.jpg)
-
 Razer Merchant Services Wordpress WooCommerce Plugin
 =====================
 
@@ -22,19 +20,19 @@ Supported version
 Notes
 -----
 
-MOLPay Sdn. Bhd. is not responsible for any problems that might arise from the use of this module. 
+Razer Merchant Services is not responsible for any problems that might arise from the use of this module. 
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
 assistance, please email support-sa@razer.com 
 
 Downloads
 ---------
-* [WooCommerce MOLPay Normal Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.7.x/v2.7.1/woocommerce_molpay_normal.zip?raw=true)
+* [WooCommerce Razer Merchant Services Normal Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v3.0.x/v3.0.0/woocommerce_rms_normal.zip?raw=true)
 
-* [WooCommerce MOLPay Seamless Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.7.x/v2.7.1/woocommerce_molpay_seamless.zip?raw=true)
+* [WooCommerce Razer Merchant Services Seamless Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v3.0.x/v3.0.0/woocommerce_rms_seamless.zip?raw=true)
 
-* [WooCommerce MOLPay Seamless Plugin for Sequential Order Numbers](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.6.x/v2.6.0/woocommerce_molpay_seamless_for_sequential_order_numbers.zip?raw=true)
+* [WooCommerce Razer Merchant Services Seamless Plugin for Sequential Order Numbers](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v3.0.x/v3.0.0/woocommerce_rms_seamless_for_sequential_order_numbers.zip?raw=true)
 
-* [WooCommerce MOLPay Seamless Plugin for Sequential Order Numbers Pro](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v2.6.x/v2.6.0/woocommerce_molpay_seamless_for_sequential_order_numbers_pro.zip?raw=true)
+* [WooCommerce Razer Merchant Services Seamless Plugin for Sequential Order Numbers Pro](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v3.0.x/v3.0.0/woocommerce_rms_seamless_for_sequential_order_numbers_pro.zip?raw=true)
 
 Installations
 -------------
@@ -49,7 +47,7 @@ Installations
 
 5. Now, navigate to WooCommerce > Settings > Payment Gateways/Checkout.
 
-6. Click on the Payment Gateways | `MOLPay`, fill up the required MOLPay plugin admin configuration setting such as Merchant ID, Verify Key, Secret Key, and Account Type.
+6. Click on the Payment Gateways | `Razer Merchant Services`, fill up the required Razer Merchant Services plugin admin configuration setting such as Merchant ID, Verify Key, Secret Key, and Account Type.
 
 7. Enable/Configure the other setting like `Ordering Plugins`, `Payment Title`, `Channel` if required. 
 
@@ -61,7 +59,7 @@ Installations
 
 8. Save the configuration setting.
 
-9. Log into [RazerMS Merchant Portal](https://portal.molpay.com), click Transaction > Transaction Settings > End Point Setting.
+9. Log into [RazerMS Merchant Portal](https://portal.merchant.razer.com), click Transaction > Transaction Settings > End Point Setting.
 
 10. Fill in Callback URL with your shopping cart URL.
 
@@ -76,13 +74,13 @@ Installations
 Additional installation
 -------------
 
-1. The following steps is for user who want to use MOLPay Plugin for Sequential Order Numbers & Sequential Order Numbers Pro.
+1. The following steps is for user who want to use Razer Merchant Services Plugin for Sequential Order Numbers & Sequential Order Numbers Pro.
 
 2. Download WooCommerce Sequential Order Numbers plugin / WooCommerce Sequential Order Numbers Pro plugin
 
 3. Login to your Wordpress WooCommerce backend dashboard, Navigate to Plugins menu.
 
-4. Once the plugin finish installing, Actived it.
+4. Once the plugin finish installing, activate it.
 
 **Download Link** 
 
