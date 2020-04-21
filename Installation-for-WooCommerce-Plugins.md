@@ -24,7 +24,7 @@ Razer Merchant Services is not responsible for any problems that might arise fro
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
 assistance, please email support-sa@razer.com 
 
-![Razer Merchant Services Seamless Plugin](https://user-images.githubusercontent.com/19460508/76588159-3ffb9580-6521-11ea-8fc7-023c1d8d86a3.png)
+![image](https://user-images.githubusercontent.com/19460508/79816681-5fa29b00-83b6-11ea-9171-badba8ecf790.png)
 
 Downloads
 ---------
