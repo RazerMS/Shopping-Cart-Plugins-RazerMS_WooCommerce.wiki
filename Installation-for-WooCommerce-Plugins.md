@@ -24,7 +24,7 @@ Razer Merchant Services is not responsible for any problems that might arise fro
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
 assistance, please email support-sa@razer.com 
 
-![image](https://user-images.githubusercontent.com/19460508/79816681-5fa29b00-83b6-11ea-9171-badba8ecf790.png)
+![image](https://user-images.githubusercontent.com/19460508/79822453-c24e6380-83c3-11ea-91f7-acf8b97e8e2a.png)
 
 Downloads
 ---------
