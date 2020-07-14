@@ -28,9 +28,9 @@ assistance, please email support-sa@razer.com
 
 Downloads
 ---------
-* [WooCommerce Razer Merchant Services Normal Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v3.0.x/v3.0.1/woocommerce_rms_normal.zip?raw=true)
+* [WooCommerce Razer Merchant Services Normal Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v3.0.x/v3.0.2/woocommerce_rms_normal.zip?raw=true)
 
-* [WooCommerce Razer Merchant Services Seamless Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v3.0.x/v3.0.1/woocommerce_rms_seamless.zip?raw=true)
+* [WooCommerce Razer Merchant Services Seamless Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v3.0.x/v3.0.2/woocommerce_rms_seamless.zip?raw=true)
 
 * [WooCommerce Razer Merchant Services Seamless Plugin for Sequential Order Numbers](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v3.0.x/v3.0.1/woocommerce_rms_seamless_for_sequential_order_numbers.zip?raw=true)
 
