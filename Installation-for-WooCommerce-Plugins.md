@@ -16,7 +16,7 @@ Downloads (Choose only one)
 ---------------------------  
 * [WooCommerce Razer Merchant Services Normal Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v3.0.x/v3.0.2/woocommerce_rms_normal.zip?raw=true)
 
-* [WooCommerce Razer Merchant Services Seamless Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/tree/master/dist/WooCommerce/v5.x.x/v5.7.2) (_Recommended_)
+* [WooCommerce Razer Merchant Services Seamless Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WooCommerce/v6.x.x/v6.1.0/woocommerce_rms_seamless.zip) (_Recommended_)
 
 Installations
 -------------
