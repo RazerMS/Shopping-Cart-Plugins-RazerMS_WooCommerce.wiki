@@ -9,7 +9,7 @@ ClassiPress Version 3.2.1
 
 Notes
 -----
-MOLPay Sdn. Bhd. is not responsible for any problems that might arise from the use of this module. 
+Razer Merchant Services. is not responsible for any problems that might arise from the use of this module. 
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
 assistance, please email support-sa@razer.com 
 
@@ -33,7 +33,7 @@ Installation
 
 7. Click `MOLPay` tab to configure the MOLPay back-end configuration. Choose the option to enable/disable the gateway and fill in the Merchant ID and Verify Key field. If you ain't get it. Please contact our support.
 
-8. Save the configuration. Then login to [RazerMS Merchant Portal](https://portal.molpay.com).
+8. Save the configuration. Then login to [RazerMS Merchant Portal](https://portal.merchant.razer.com).
 
 9. Click on the `MERCHANT PROFILE` menu. Fill in Callback URL with your wordpress themes URL.
 
