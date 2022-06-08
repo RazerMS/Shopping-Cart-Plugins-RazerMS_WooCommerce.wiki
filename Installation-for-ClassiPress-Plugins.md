@@ -31,7 +31,7 @@ Installation
 
 6. Then click the `ClassiPress` > `Gateway` on the left sidebar menu. You will see the activated payment gateway here display as a tab.
 
-7. Click `MOLPay` tab to configure the MOLPay back-end configuration. Choose the option to enable/disable the gateway and fill in the Merchant ID and Verify Key field. If you ain't get it. Please contact our support.
+7. Click `Razer Merchant Services` tab to configure the Razer Merchant Services back-end configuration. Choose the option to enable/disable the gateway and fill in the Merchant ID and Verify Key field. If you ain't get it. Please contact our support.
 
 8. Save the configuration. Then login to [RazerMS Merchant Portal](https://portal.merchant.razer.com).
 
