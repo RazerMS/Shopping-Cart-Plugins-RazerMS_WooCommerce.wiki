@@ -26,9 +26,9 @@ Installations
 
 3. Now, login to your Wordpress backend dashboard, activate the plugin.
 
-4. Navigate to Setting > Store > Payments, Click on MOLPay Malaysia Online Payment Gateway Settings and fill in the Merchant ID and Verify Key
+4. Navigate to Setting > Store > Payments, Click on Razer Merchant Services Payment Gateway Settings and fill in the Merchant ID and Verify Key
 
-5. You can get it from [RazerMS Merchant Portal](https://portal.molpay.com).
+5. You can get it from [RazerMS Merchant Portal](https://portal.merchant.razer.com).
 
 6. Save the configurations.
 
