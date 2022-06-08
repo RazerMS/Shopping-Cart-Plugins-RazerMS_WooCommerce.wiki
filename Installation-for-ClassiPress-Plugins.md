@@ -27,7 +27,7 @@ Installation
 
 4. Login as ClassiPress Admin, click to `Plugins` menu.
 
-5. Find the ClassiPress MOLPay. Click on `"activate"` link to activate MOLPay Payment Gateway.
+5. Find the ClassiPress Razer Merchant Services. Click on `"activate"` link to activate Razer Merchant Services Payment Gateway.
 
 6. Then click the `ClassiPress` > `Gateway` on the left sidebar menu. You will see the activated payment gateway here display as a tab.
 
