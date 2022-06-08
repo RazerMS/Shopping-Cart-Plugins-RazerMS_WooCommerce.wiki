@@ -10,13 +10,13 @@ WP eCommerce 3.9.x.x and WP 4.1.x
 
 Notes
 -----
-MOLPay Sdn. Bhd. is not responsible for any problems that might arise from the use of this module. 
+Razer Merchant Services. is not responsible for any problems that might arise from the use of this module. 
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
 assistance, please email support-sa@razer.com 
 
 Downloads
 ---------
-* [WP eCommerce MOLPay Normal Plugin](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WP%20eCommerce/v2.1.x/wp-e-commerce_molpay_normal_v2.1.1.zip?raw=true)
+* [WP eCommerce Razer Merchant Services Normal Plugin](https://github.com/MOLPay/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/WP%20eCommerce/v2.1.x/wp-e-commerce_molpay_normal_v2.1.1.zip?raw=true)
 
 Installations
 -------------
