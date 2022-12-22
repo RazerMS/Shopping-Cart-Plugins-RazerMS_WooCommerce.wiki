@@ -1,4 +1,4 @@
-Razer Merchant Services Wordpress WooCommerce Plugin
+Razer Merchant Services Wordpress WooCommerce Plugin for RMS Indonesia
 =====================
 
 Razer Merchant Services Plugin for Wordpress WooCommerce Shopping Cart developed by Razer Merchant Services technical team.
