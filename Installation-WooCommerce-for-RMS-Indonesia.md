@@ -10,18 +10,20 @@ Razer Merchant Services is not responsible for any problems that might arise fro
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
 assistance, please email support-sa@razer.com 
 
-![image](https://user-images.githubusercontent.com/19460508/79822453-c24e6380-83c3-11ea-91f7-acf8b97e8e2a.png)
+![image](https://user-images.githubusercontent.com/9556484/209106590-db9509c4-7826-42c4-9023-6d512722d342.png)
 
 Downloads (Choose only one)
 ---------------------------  
-* [WooCommerce Razer Merchant Services Normal Plugin](https://github.com/RazerMS/Shopping-Cart-Plugins-RazerMS_WooCommerce/blob/master/dist/WooCommerce/v3.0.x/v3.0.x/woocommerce_rms_normal.zip)
+* [WooCommerce Razer Merchant Services Normal Plugin](https://github.com/RazerMS/Shopping-Cart-Plugins-RazerMS_WooCommerce/blob/master/dist/WooCommerce/v3.0.x/v3.0.x/woocommerce_rms_normal.zip)  
+
+
 
 * [WooCommerce Razer Merchant Services Seamless Plugin](https://github.com/RazerMS/Shopping-Cart-Plugins-RazerMS_WooCommerce/blob/master/dist/WooCommerce/v6.x.x/v6.1.4/woocommerce_rms_seamless.zip) (_Recommended_)
 
 Installations
 -------------
 
-1. Download the plugin. (_Note: For sequential order numbers plugin, refer_ [_additional installation_](#additional-installation))
+1. Download the plugin.
 
 2. Now, login to your Wordpress backend dashboard, Navigate to Plugins menu.
 
