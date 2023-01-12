@@ -45,7 +45,7 @@ Installations
 
 7. Save the configuration setting.
 
-8. Log into [RazerMS Merchant Portal](https://portal.merchant.razer.com), click Transaction > Transaction Settings > End Point Setting.
+8. Log into [RazerMS Merchant Portal](https://portal.e2pay.co.id), click Transaction > Transaction Settings > End Point Setting.
 
 9. Fill in Callback URL with your shopping cart URL.
 
