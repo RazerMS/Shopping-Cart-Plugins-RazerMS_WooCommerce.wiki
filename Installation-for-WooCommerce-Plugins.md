@@ -14,12 +14,9 @@ assistance, please email support-sa@razer.com
 
 Downloads (Choose only one)
 ---------------------------  
-* [WooCommerce Razer Merchant Services Normal Plugin](https://github.com/RazerMS/Shopping-Cart-Plugins-RazerMS_WooCommerce/files/11572463/woocommerce_rms_normal_3.0.6.zip)
+* [WooCommerce Razer Merchant Services Normal Plugin](https://github.com/RazerMS/Shopping-Cart-Plugins-RazerMS_WooCommerce/files/11572463/woocommerce_rms_normal_3.0.6.zip) (_Recommended_)
 
-
-* [WooCommerce Razer Merchant Services Seamless Plugin](https://github.com/RazerMS/Shopping-Cart-Plugins-RazerMS_WooCommerce/files/11484159/woocommerce_rms_seamless_6.1.3.zip) (_Recommended_)
-
-
+* [WooCommerce Razer Merchant Services Seamless Plugin](https://github.com/RazerMS/Shopping-Cart-Plugins-RazerMS_WooCommerce/files/11866046/woocommerce_rms_seamless_6.1.4.zip)
 
 Installations
 -------------
