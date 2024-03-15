@@ -58,22 +58,6 @@ Installations
   
 *Replace `shoppingcarturl` with your shoppingcart domain
 
-Additional installation
--------------
-
-1. The following steps is for user who want to use Razer Merchant Services Plugin for Sequential Order Numbers & Sequential Order Numbers Pro.
-
-2. Download WooCommerce Sequential Order Numbers plugin / WooCommerce Sequential Order Numbers Pro plugin
-
-3. Login to your Wordpress WooCommerce backend dashboard, Navigate to Plugins menu.
-
-4. Once the plugin finish installing, activate it.
-
-**Download Link** 
-
-[WooCommerce Sequential Order Numbers Plugin](https://wordpress.org/plugins/woocommerce-sequential-order-numbers/)
-
-[WooCommerce Sequential Order Numbers Pro Plugin](https://woocommerce.com/products/sequential-order-numbers-pro/)
 
 Contribution
 ------------
