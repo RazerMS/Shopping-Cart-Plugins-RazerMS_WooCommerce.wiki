@@ -18,7 +18,7 @@ Downloads (Choose only one)
  (_Recommended_)
 
 
-* [WooCommerce Razer Merchant Services Seamless Plugin](https://github.com/RazerMS/Shopping-Cart-Plugins-RazerMS_WooCommerce/files/12405577/woocommerce_rms_seamless_6.1.7.zip)
+* [WooCommerce Razer Merchant Services Seamless Plugin](https://github.com/user-attachments/files/16706005/woocommerce_rms_seamless_6.1.8.zip)
 
 
 Installations
