@@ -15,7 +15,8 @@ assistance, please email support-sa@razer.com
 
 Downloads
 ---------
-* [WP ClassiPress RazerMS Normal Plugin](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/blob/master/dist/ClassiPress/v1.x/classipress_v1.0.zip?raw=true)
+* [WP ClassiPress RazerMS Normal Plugin](https://github.com/user-attachments/files/17699033/classipress_v1.1.zip)
+
 
 Installation
 -------------
